@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      vertical-align: middle;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#a1d2aa",
+            "secondary-fixed-dim": "#e9c400",
+            "tertiary-fixed-dim": "#c6c6c6",
+            "primary-fixed-dim": "#a1d2aa",
+            "on-tertiary-fixed": "#1b1b1b",
+            "on-error": "#ffffff",
+            "surface-bright": "#fafaf5",
+            "surface-container-highest": "#e3e3de",
+            "on-background": "#1a1c19",
+            "primary": "#325f3f",
+            "primary-fixed": "#bcefc5",
+            "on-error-container": "#93000a",
+            "primary-container": "#4a7856",
+            "surface-container-high": "#e8e8e3",
+            "error-container": "#ffdad6",
+            "outline-variant": "#c1c9bf",
+            "error": "#ba1a1a",
+            "inverse-surface": "#2f312e",
+            "on-secondary-container": "#6e5c00",
+            "on-tertiary-fixed-variant": "#474747",
+            "outline": "#717971",
+            "surface-tint": "#3a6847",
+            "surface-container": "#eeeee9",
+            "surface-dim": "#dadad5",
+            "on-tertiary-container": "#f2f2f2",
+            "on-primary-container": "#cbfed4",
+            "secondary-fixed": "#ffe16d",
+            "surface-variant": "#e3e3de",
+            "tertiary-fixed": "#e2e2e2",
+            "on-tertiary": "#ffffff",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#414941",
+            "on-primary-fixed-variant": "#225031",
+            "inverse-on-surface": "#f1f1ec",
+            "secondary-container": "#fcd400",
+            "on-surface": "#1a1c19",
+            "tertiary-container": "#6e6e6e",
+            "tertiary": "#565656",
+            "on-secondary-fixed": "#221b00",
+            "on-primary-fixed": "#00210d",
+            "surface-container-low": "#f4f4ef",
+            "background": "#fafaf5",
+            "on-secondary-fixed-variant": "#544600",
+            "surface": "#fafaf5",
+            "on-primary": "#ffffff",
+            "secondary": "#705d00"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "container-max": "1280px",
+            "gutter": "24px",
+            "margin": "24px",
+            "base": "8px",
+            "sm": "12px",
+            "md": "24px",
+            "xs": "4px",
+            "lg": "48px",
+            "xl": "80px"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Epilogue"],
+            "headline-xl": ["Epilogue"],
+            "headline-lg": ["Epilogue"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+            "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.08em", "fontWeight": "700"}],
+            "label-lg": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+            "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+            "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 border-b bg-[#F5F5F0] border-black/10">
+<div class="flex justify-between items-center h-20 px-8 max-w-[1280px] mx-auto">
+<div class="text-2xl font-black text-[#4A7856] tracking-tighter">草悟道美食</div>
+<div class="hidden md:flex items-center gap-8 font-['Epilogue'] tracking-tight text-sm font-medium">
+<a class="text-[#4A7856] border-b-2 border-[#4A7856] pb-1" href="#restaurants">精選餐廳</a>
+<a class="text-zinc-600 hover:text-black hover:bg-[#4A7856]/5 transition-all duration-300 px-2 py-1 rounded" href="#map">綠園道地圖</a>
+<a class="text-zinc-600 hover:text-black hover:bg-[#4A7856]/5 transition-all duration-300 px-2 py-1 rounded" href="#gallery">美食圖庫</a>
+<a class="text-zinc-600 hover:text-black hover:bg-[#4A7856]/5 transition-all duration-300 px-2 py-1 rounded" href="#about">關於我們</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-lg active:scale-[0.98] transition-transform">
+          立即訂位
+        </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="lush green urban park with walking paths and modern architecture in the background during a soft golden afternoon light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWFR-K3B-kPDoyBGtmw0xAkWpyOdylFLcWgJW_NnIlM-5nv_AH0x8iUjO4rwtIUY87PSyxOqIUq7X2X4JPJtQqwOoEgLwjmJkxspn9dcMjMQIEqBETt7O2PyCcRXVAcdYf1e0WwclpaPwvKLEkSvjeb3NjEOw226HYAK2QouJFeGmVuESP5-QnHP296iqOxJyG2dKaxAhFqbjeGR1L7KThhiYv6R7ENrvjyIohZz0KeWqIzhvM4F3X29kvK2hKzCMfzKRHuS7qlBI"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<div class="container-max mx-auto px-8 relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-fixed rounded-full font-label-sm mb-6">台中西區</span>
+<h1 class="font-headline-xl text-white mb-6 drop-shadow-md">探索草悟道的味蕾之旅</h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-xl">在台中最具活力的藝術走廊中心，體驗精心挑選的美食勝地。</p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-lg hover:brightness-110 transition-all">探索景點</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-full font-label-lg hover:bg-white/20 transition-all">查看地圖</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Restaurants Section -->
+<section id="restaurants" class="py-xl container-max mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline-lg text-primary mb-4">精選用餐體驗</h2>
+<p class="font-body-lg text-tertiary max-w-lg">綠園道上最優質的餐廳，以獨特的氛圍和卓越的食材為您精心挑選。</p>
+</div>
+<div class="flex gap-2">
+<button class="p-3 border border-outline/20 rounded-full hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="p-3 border border-outline/20 rounded-full hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group bg-white rounded-xl border border-black/5 overflow-hidden transition-all hover:border-primary/20">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="minimalist modern cafe interior with light wood furniture, white walls, and large windows looking out onto green trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJAyiarL9ypYl-qms_DvjFw_B-Bp1gs-UN5-IkFUJ0xBobMPOp90VlG20YEh0JcNpZilVTN2c45WOrbHOW2fTFTBPV5geGgUWINy2XG8m-MnD3hieIHY61IYfQmJc_b_i9cELzAe_PTB-trrTwxYluv41qG1sUWVIQDoYDS1ZKRpfnsb6K4Tpr0XOBNqmlB86z_JfOx9sLitlymCbA6k2RyigvGPTAQii2NobtwwIdqjeN_iEI9ReIriVX8HMBNmX40JfBaran-qw"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-on-surface">森林釀造</h3>
+<span class="text-secondary font-label-sm">現代咖啡館</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">在鬱鬱蔥蔥的室內植物中，提供特色咖啡和以植物為靈感的早餐拼盤的寧靜聖地。</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">素食友善</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">戶外座位</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white rounded-xl border border-black/5 overflow-hidden transition-all hover:border-primary/20">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="bright mediterranean bistro patio with yellow umbrellas and blue chairs, sunlit and vibrant atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUcuGFU1Njc5doee0dOnIcgfePYW2qB5GfTjZn9YoagMD3ER3EWuI2UWkpqGTqZh6FSDiDqfLjbHWlYex0ELa_Iesm1fcfsbkRXwjaX-8By4HsyniN4EjWNWc3D9UsdwDtlxkZ7j571aMnwPnmNGyB2OHyo4csXhXNWSd1NQLq1iXEiHE2Dgi31UhA-vAUPNQAhxUnjDFBG0r3tQkyXox35vUOPhRfuOFvTAyapreJjn_1Ty1aq33YJoqqajYcmfIetQbQrixUS10"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-on-surface">沐日小館</h3>
+<span class="text-secondary font-label-sm">地中海料理</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">以充滿活力的季節性前菜和手工石烤麵包，將地中海的溫暖帶到台中。</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">戶外用餐</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">精選酒款</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white rounded-xl border border-black/5 overflow-hidden transition-all hover:border-primary/20">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="industrial chic fusion restaurant with steam rising from a noodle counter and neon accents on the wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjgd3YswEzmH7YitO9MseQLw_pbkx2NEQgvffobqjni2vPGmFQkTj2eGJ-PlH9m-YczJ0E3ZJl90oHoJqWJWfJrzNSILQZnxcLddGrQ0rWpPzsOKdLK3bvjz-Z1LKymgoW5JGeUHXUHcylk8PfLQqXZ95aY6-7pRdTib07gnTPeUGVfOJzvHx6TpHjYLLYrKixyw-ocBlcgqZ2rUa0XlpExuxOzsdWi5xDf7_193pZkPD1lzZ0jSY4sn-MiMfLq6DrQ6Ek6sKxvtY"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-headline-md text-on-surface">匠心麵食實驗室</h3>
+<span class="text-secondary font-label-sm">傳統融合</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">透過現代烹飪技術和受全球啟發的大膽風味，重新構想台灣麵食傳統。</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">主廚推薦</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-label-sm">精釀啤酒</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Gallery (Asymmetric Layout) -->
+<section id="gallery" class="py-xl bg-surface-container-low">
+<div class="container-max mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-on-surface mb-4">舌尖上的調色盤</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">一窺定義草悟道美食場景的多元風味。</p>
+</div>
+<div class="grid grid-cols-12 gap-6 h-[800px]">
+<!-- Big Feature -->
+<div class="col-span-12 md:col-span-7 relative group overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="a vibrant salad bowl with fresh greens, grilled salmon, and edible flowers on a dark textured plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCfJrADis9ruAY82LNsYM2ZDRVFxGLSOuDLjw2ArvhF4jtNm9Ike7QIgex_LehCtn_sM8RQpDjrt_MYVBb7TvyaexeO0LFrKpx5NUxOiCJ0yq2B0BxMXeDXjSWbdlC13FPNuHv7XRwhnw-Lzjv7IQEgPUv7Mauqr2F1sJc4oXg4jWULvYfl8AfFXFw5fV6Y8bVUIFHjZ4iZ8znOTx2j71qf-gxsiO28G6TerQIt6_U4qFgi_Ug2i_TJjBUkFwoEpSMe9UkNigpMWY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<p class="text-white font-headline-md">植物系豐收沙拉碗</p>
+<p class="text-white/80 font-body-md">森林釀造</p>
+</div>
+</div>
+<!-- Side Column 1 -->
+<div class="col-span-12 md:col-span-5 grid grid-rows-2 gap-6">
+<div class="relative group overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="freshly baked sourdough bread with balsamic dip and olives on a rustic wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkMyNopkEsbnj5S9unegcZfeoJ45Qa1KcHNyBl85ulFPoBTYFjmmZJSS03wrywGkoLEGl5cfzrRvl341yiUgIRkYO6XIONobPd15H-N91ZTTH3Bfa1Vm1PQD_4V_V4i55sLe-GqNyblw4cMRyLfF24hkOXijoYc5qlzvc5IVYRba8dVGSkY9H80w2Bo1rnRY6mmitqUO2nOMvH-kfPi5-VquFttr062S8tO87lSsiK6-hGWRuUv_v_tYo1corD3B2pW7wJd--sbIU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<p class="text-white font-headline-md">手工酸種麵包盤</p>
+<p class="text-white/80 font-body-md">沐日小館</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="bowl of steaming fusion noodles with soft boiled egg and spring onions in a rich dark broth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwQFBrUrrAKkO0oLh6Uk0ibt1oifGbMcJn2PsJjkPoTXeo_r-ryRHITEnS_ECH7RYPZvauCqw1-A5JVWG2wFmTsCFW5O1IIRr3-itZL54984IDWGuVfunjJMH1LEwL3o4eY3XROTEABzcQYJ5S1a90RpB5lB7RCVE6gwvcwFR-ROSprKqcNnp3xucm2lyC3g-g2ImRliC1yY0PUT6vmHmLS6xuktkRHaECRSy1h2Q1UBF0DAQbHB1NFQlwYRsL96N6As7qrPPPNUo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<p class="text-white font-headline-md">黑松露擔擔麵</p>
+<p class="text-white/80 font-body-md">匠心麵食實驗室</p>
+</div>
+</div>
+</div>
+<!-- Bottom Accent -->
+<div class="col-span-12 md:col-span-12 relative h-40 group overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close up of colorful craft cocktails with garnish on a marble bar counter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6d--5dqvbnV57fK9i5NwIXTJ_pqrRWsn31eeaZlH1466y2r6Hag31d4dwdxCq_alxqjVd9fW4aNWRgDqiN3fAYcMTLvGjEbkOq5f9YR_rYEBj4AyFj2x-sU50w7CO-5sDw8LZzXGaZYdNViqybAZx3i22ES7mfaBPaKJCAwqruKb7Wy-Hu9e8e0f_wDtrmgXqKG9r_wnhSFLuXj46xuDe4HFddbjH8hI5Mf_cQuviC5c6NAGzmkhoIYw9Ibf8zr2V_1tgldLikdI"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+<button class="bg-white text-primary px-8 py-3 rounded-full font-label-lg flex items-center gap-2">
+                查看完整圖庫 <span class="material-symbols-outlined">collections</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location Map Section -->
+<section id="map" class="py-xl container-max mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-primary mb-6">尋找您的下一個最愛</h2>
+<p class="font-body-lg text-on-surface-variant mb-8">沿著 2 公里長的綠地，我們的餐廳距離國立自然科學博物館和市民廣場僅幾步之遙。</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed">map</span>
+</div>
+<div>
+<p class="font-headline-md text-on-surface">綠園道環線</p>
+<p class="font-body-md text-on-surface-variant">連接藝術與美食的精選步道。</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed">park</span>
+</div>
+<div>
+<p class="font-headline-md text-on-surface">城市綠洲</p>
+<p class="font-body-md text-on-surface-variant">台中的城市之肺，非常適合餐後漫步。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[500px] bg-surface-container rounded-xl overflow-hidden border border-black/5 relative group">
+<div class="absolute inset-0 bg-[#e5e3df]">
+<!-- Placeholder for map image -->
+<img class="w-full h-full object-cover opacity-50 grayscale" data-alt="abstract stylized aerial map view of an urban grid with green park spaces" data-location="Taichung City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZh742G2MX7fwy_0waZHHbiumYcBX4qc8aEOHmJnQta8CvumbpYhoUIcyEf4LPndb0nNUsf-KSkGsFS5N8NT9Z01HI1bEkGhZsxJgATcCFUhVxSWA7TQ_IjHgtBNykZs4F5dO2dHUdw1RhxNiDeUd-TKTUcJ23E6Nt2CevnPPnJfBKZwnAbieUKSg4GD2mG94E6CqA6TMfprh05gBNhLBodYScmBPrg-oR_bIZro7Ekh6s9ccQexluOu4B-_z37vcO7yz05B8VgCc"/>
+<!-- Custom Markers -->
+<div class="absolute top-[30%] left-[40%] -translate-x-1/2 -translate-y-full">
+<div class="relative">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-white px-3 py-1 rounded shadow-sm whitespace-nowrap font-label-sm border border-black/5">森林釀造</div>
+</div>
+</div>
+<div class="absolute top-[70%] left-[60%] -translate-x-1/2 -translate-y-full">
+<div class="relative">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 bg-white px-3 py-1 rounded shadow-sm whitespace-nowrap font-label-sm border border-black/5">沐日小館</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6 bg-white p-4 rounded-lg shadow-lg flex justify-between items-center">
+<div>
+<p class="font-label-lg">台中市西區</p>
+<p class="font-label-sm text-on-surface-variant">草悟道綠色走廊</p>
+</div>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-full text-sm font-label-lg">規劃路線</button>
+</div>
+</div>
+</div>
+</section>
+<!-- FAB (Suppressed on Landing but here for completeness based on context) -->
+<!-- Suppressed according to "Shell Visibility" rule for focused landing canvas -->
+</main>
+<!-- Footer Shell -->
+<footer id="about" class="w-full border-t border-black/5 bg-white">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 py-16 px-8 max-w-[1280px] mx-auto font-['Epilogue'] text-sm leading-relaxed">
+<div class="space-y-6">
+<div class="text-xl font-bold text-[#4A7856]">草悟道美食</div>
+<p class="text-zinc-500 dark:text-zinc-400 max-w-xs">
+          沿著台中最美麗的綠色走廊，策劃最優質的烹飪體驗。
+        </p>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-[#4A7856]">聯絡我們</h4>
+<ul class="space-y-3">
+<li><a class="text-zinc-500 hover:text-[#4A7856] underline transition-all" href="https://maps.google.com/?q=West+District,+Taichung+City" target="_blank" rel="noopener noreferrer">地址：台中市西區</a></li>
+<li><a class="text-zinc-500 hover:text-[#4A7856] underline transition-all" href="tel:+886423000000">電話：+886 4 2300 0000</a></li>
+<li><a class="text-zinc-500 hover:text-[#4A7856] underline transition-all" href="mailto:hello@greenwayeats.com">電子郵件：hello@greenwayeats.com</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-[#4A7856]">追蹤我們</h4>
+<div class="flex gap-4">
+<a class="text-zinc-500 hover:text-[#4A7856] transition-all opacity-80 hover:opacity-100" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined">camera</span> Instagram
+          </a>
+<a class="text-zinc-500 hover:text-[#4A7856] transition-all opacity-80 hover:opacity-100" href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+<span class="material-symbols-outlined">social_leaderboard</span> Facebook
+          </a>
+</div>
+<p class="text-zinc-400 mt-8">© 2024 台中草悟道美食。為城市探索者精心策劃。</p>
+</div>
+</div>
+</footer>
+</body></html>
